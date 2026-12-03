@@ -447,3 +447,4 @@
 - 2026-12-01 16:34 — Adjust the mobile spacing
 - 2026-12-03 09:42 — Clean up unused styles
 - 2026-12-03 12:47 — Polish button labels
+- 2026-12-03 14:18 — Tidy list empty states
