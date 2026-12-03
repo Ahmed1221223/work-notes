@@ -445,3 +445,4 @@
 - 2026-12-01 12:29 — Align card padding
 - 2026-12-01 14:07 — Refresh the dashboard notes
 - 2026-12-01 16:34 — Adjust the mobile spacing
+- 2026-12-03 09:42 — Clean up unused styles
