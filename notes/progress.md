@@ -455,3 +455,4 @@
 - 2026-12-11 11:54 — Record a follow-up in the notes
 - 2026-12-17 10:50 — Refine the main screen copy
 - 2026-12-17 12:19 — Tidy list empty states
+- 2026-12-17 15:52 — Tighten validation messages
