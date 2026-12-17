@@ -453,3 +453,4 @@
 - 2026-12-10 11:23 — Review the latest screen changes
 - 2026-12-10 16:58 — Record a follow-up in the notes
 - 2026-12-11 11:54 — Record a follow-up in the notes
+- 2026-12-17 10:50 — Refine the main screen copy
